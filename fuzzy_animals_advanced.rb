@@ -59,7 +59,7 @@ end
 
 class Bird < Animal
     def talk
-        puts "#{@name} says Chirp! Chirip!"
+        puts "#{@name} says Chirp! Chirp!"
     end
 end
 
@@ -92,7 +92,7 @@ whisky.talk
 polly.talk
 
 dillon = Armadillo.new
-dillon.name = "Dillon the bronik"
+dillon.name = "Dillon the bronick"
 dillon.age = 2
 
 dillon.move("burrow")
